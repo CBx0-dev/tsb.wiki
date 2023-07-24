@@ -181,6 +181,7 @@ builder.use(PLUGINS.MY_ORGANISATION.MINIFIER);
 ```
 
 If desired, you can use random characters as your `<MyUniqueVerificationName>`, as long as it remains unique.
+
 ---
 <a id="man"></a>
 # Plugin Management
