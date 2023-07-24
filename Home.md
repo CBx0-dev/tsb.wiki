@@ -10,6 +10,6 @@ editing!
 - Build
     - [Modified build](internal/Build.md)
 - Plugins
-    - [Development](./plugins/PluginDevelopment.md)
-    - [Management](./plugins/PluginManagement.md)
+    - [Development](plugins#dev)
+    - [Management](plugins#man)
 - [Roadmap](./Roadmap.md)
