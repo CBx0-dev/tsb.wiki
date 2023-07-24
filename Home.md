@@ -6,9 +6,9 @@ editing!
 
 ## Content
 
-- [Structure](internal/Internals.md)
+- [Structure](structure)
 - Build
-    - [Modified build](internal/Build.md)
+    - [Modified build](costume build)
 - Plugins
     - [Development](plugins#dev)
     - [Management](plugins#man)
