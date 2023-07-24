@@ -1,12 +1,10 @@
-# Plugin
-
 - [Development](#dev)
 - [Management](#man)
 
 ---
 
 <a id="dev"></a>
-## Plugin Development
+# Plugin Development
 
 > This WIKI Page is not finished, as it will require updates due to the planned plugin integration changes, ensuring it
 > aligns with the latest standards.
@@ -157,7 +155,7 @@ minify our code and write it to the filesystem using the `writeFileSync` functio
 Since we don't want to replace the generated code, but rather produce a minified version of it, we return `null` to
 indicate that no changes were made.
 
-### Better plugin access
+## Better plugin access
 
 Finally, we can add our `<MyUniqueVerficationName>` to the PLUGINS object to make it easier to use.
 
@@ -214,9 +212,9 @@ If desired, you can use random characters as your `<MyUniqueVerificationName>`, 
 
 ---
 <a id="man"></a>
-## Plugin Management
+# Plugin Management
 
-### Disable a plugin
+## Disable a plugin
 
 If you want to remove a plugin from your TSB build, you don't need to delete the source code; instead, simply comment
 out the place where the plugin is registered to the `PluginHandler`, for example, in the utils.
@@ -228,7 +226,7 @@ PluginHandler.register(new NodeJSLoader());
 PluginHandler.register(new Packer());
 ```
 
-### Disable a collection
+## Disable a collection
 
 If you want to remove multiple plugins, for example, those of an organization, it can be easily accomplished by removing
 the module instances of the NodeJS loader of the tsb module in the config file. However, it is important never to remove
@@ -248,7 +246,7 @@ builder.add_module("tsb",
     .use(PLUGINS.UTILS.MINIFIER);
 ```
 
-### Plugin Management through CLI [WIP]
+## Plugin Management through CLI [WIP]
 
 In a future update, it is planned that plugins will be added and removed directly through TSB CLI commands, and plugin
 development will be facilitated via a dedicated TSB Template, simplifying the process, and requiring only packaging
