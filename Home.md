@@ -8,7 +8,7 @@ editing!
 
 - [Structure](structure)
 - Build
-    - [Modified build](costume build)
+    - [Modified build](costume-build)
 - Plugins
     - [Development](plugins#dev)
     - [Management](plugins#man)
