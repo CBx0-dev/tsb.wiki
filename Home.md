@@ -12,4 +12,4 @@ editing!
 - Plugins
     - [Development](plugins#dev)
     - [Management](plugins#man)
-- [Roadmap](./Roadmap.md)
+- [Roadmap](roadmap)
